@@ -1,5 +1,9 @@
-Particle Data Management library provides functions to help file I/O for massive particles.
-  - Management of distributed files
+Particle Data Management library provides functions to help file I/O of massive particles on distributed parallel environments. PDMlib includes:
+ - Management of particles by a DFI file (meta data).
+ - data compression by fpzip, zlib, RLE encodings.
+ - re-distribution of particle data for a different number of processes at restart.
+ - data conversion
+ - staging helper for the K computer.
 
 
 
@@ -21,6 +25,11 @@ Software Requirement
 --------------------
 - MPI library
 - Text parser library
+- zlib
+- fpzip
+- Zoltan
+- HDF5 (option)
 
 Release
 -------
+- 2014/10/09 version
