@@ -32,4 +32,4 @@ Software Requirement
 
 Release
 -------
-- 2014/10/09 version
+- 2014/10/09 version 1.0.0
