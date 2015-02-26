@@ -11,6 +11,7 @@ Contributors
 ------------
 - Kenji Ono
 - Naoyuki Sogo
+- Syoyo Fujita
 
 Copyright
 ---------
